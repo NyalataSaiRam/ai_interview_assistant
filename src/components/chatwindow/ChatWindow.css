@@ -1,0 +1,109 @@
+.chat_container {
+  width: 70%;
+  height: 100%;
+
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.messages {
+  flex-grow: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  margin: 1rem 0;
+  padding: 1rem;
+}
+
+.header {
+  display: flex;
+}
+
+.header_user {
+  display: flex;
+  flex-grow: 1;
+  gap: 1rem;
+  text-transform: capitalize;
+}
+
+.header .timer {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  color: #ffffff8c;
+}
+
+.header .progress {
+  width: 100%;
+}
+
+.progress .progress_indicator {
+  width: 100%;
+  background: var(--secondary-color);
+  height: 2px;
+  margin: 1rem 0;
+}
+
+.messages_container {
+  flex-grow: 1;
+  overflow-y: scroll;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .chat_container {
+    width: 90%;
+    height: 100%;
+
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.276);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  width: fit-content;
+  font-size: 1rem;
+  background: rgba(128, 128, 128, 0.5);
+  padding: 1rem;
+  border-radius: 12px;
+  text-transform: capitalize;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  /* background: #FFF; */
+}
+
+.loader_container {
+  display: inline-flex;
+  margin: auto auto;
+  justify-content: center;
+  align-items: center;
+}
